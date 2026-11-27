@@ -82,8 +82,8 @@ function rr(x, y, w, h, r) { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y
 
 function panel(x0, y0, pw, ph, ymax, f, ticks, label) {
   const yb = y0 + ph, Y = (h) => yb - Math.min(h, ymax * 1.06) / ymax * ph;
-  g.save(); rr(x0, y0 - 6, pw, ph + 22, 10); g.clip();
-  g.fillStyle = "rgba(255,255,255,.018)"; g.fillRect(x0, y0 - 6, pw, ph + 22);
+  g.save(); rr(x0, y0 - 6, pw, ph + 9, 8); g.clip();
+  g.fillStyle = "rgba(255,255,255,.018)"; g.fillRect(x0, y0 - 6, pw, ph + 9);
   g.font = "11px Avenir Next, system-ui, sans-serif"; g.textBaseline = "middle";
   for (const t of ticks) { g.strokeStyle = "rgba(255,255,255,.07)"; g.lineWidth = 1; g.beginPath(); g.moveTo(x0, Y(t) + .5); g.lineTo(x0 + pw, Y(t) + .5); g.stroke(); }
   const grad = g.createLinearGradient(0, yb, 0, y0);
@@ -98,8 +98,7 @@ function panel(x0, y0, pw, ph, ymax, f, ticks, label) {
   g.lineTo(x0 + pw, Y(prof(0, f)));
   g.shadowColor = "rgba(140,235,255,.75)"; g.shadowBlur = 14; g.strokeStyle = "#d9fbff"; g.lineWidth = 1.6; g.lineJoin = "round"; g.stroke(); g.shadowBlur = 0;
   if (PINN) { g.beginPath(); for (let i = 0; i < NX; i++) { const px = x0 + X[i] / L * pw, py = Y(pinn(i, f)); i ? g.lineTo(px, py) : g.moveTo(px, py); } g.setLineDash([8, 5]); g.shadowColor = "rgba(255,140,90,.7)"; g.shadowBlur = 8; g.strokeStyle = "#ffa477"; g.lineWidth = 2.1; g.stroke(); g.shadowBlur = 0; g.setLineDash([]); }
-  const sg = g.createLinearGradient(0, yb, 0, yb + 16); sg.addColorStop(0, "#5b6b7c"); sg.addColorStop(1, "#2a3440");
-  g.fillStyle = sg; g.fillRect(x0, yb, pw, 16); g.fillStyle = "rgba(255,255,255,.35)"; g.fillRect(x0, yb, pw, 1);
+  g.fillStyle = "#6b7c8e"; g.fillRect(x0, yb, pw, 2);
   if (ymax <= 1.6) { const fade = g.createLinearGradient(0, y0 - 6, 0, y0 + ph * .16); fade.addColorStop(0, "rgba(9,15,26,.96)"); fade.addColorStop(1, "rgba(9,15,26,0)"); g.fillStyle = fade; g.fillRect(x0, y0 - 6, pw, ph * .16 + 6); }
   g.restore();
   g.fillStyle = "#7f93a8"; g.textAlign = "right"; g.font = "11px Avenir Next, system-ui, sans-serif"; g.textBaseline = "middle";
