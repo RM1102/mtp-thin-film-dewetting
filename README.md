@@ -8,6 +8,7 @@ Open the site: https://rm1102.github.io/mtp-thin-film-dewetting/
 |---|---|
 | `animations/film_2d_samescale.html` | 2D solver on one fixed height scale, with slow motion through floor arrival, hole opening and the merge |
 | `animations/film_2d.html` | Thin film, side view: from a nearly flat start until the liquid gathers into a drop |
+| `animations/film_3d_full.html` | 3D solver, the whole journey to tau 20 (five drops), slow motion at the climax; thicker floor (H_eq = 0.15) |
 | `animations/film_3d.html` | Thin film in 3D: the whole film until it first reaches the floor, and one drop forming (WebGL 2) |
 | `animations/fd_answer_key_2d.html` | The 2D finite-difference answer key, tau 0 to 20, used to score the 2D PINN |
 
