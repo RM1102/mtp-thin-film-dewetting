@@ -7,6 +7,7 @@ Open the site: https://rm1102.github.io/mtp-thin-film-dewetting/
 | Page | What it shows |
 |---|---|
 | `animations/film_2d_cinema.html` | 2D solver, the whole journey on one fixed height scale: stage titles, real time, slow motion at the climax |
+| `animations/film_2d_pinn.html` | 2D PINN (one run from the start) drawn on the solver's film, with the error at every moment; to the end of the hole stage; not reviewed |
 | `animations/film_2d_samescale.html` | 2D solver on one fixed height scale, with slow motion through floor arrival, hole opening and the merge |
 | `animations/film_2d.html` | Thin film, side view: from a nearly flat start until the liquid gathers into a drop |
 | `animations/film_3d_full.html` | 3D solver, the whole journey to tau 20 (five drops), slow motion at the climax; thicker floor (H_eq = 0.15) |
